@@ -14,7 +14,12 @@ I’m always interested in discussing and collaborating on offensive and defensi
 ### Currently Building
 
 * [Igiris](https://github.com/0xdhanesh/Igiris) - An automation-focused offensive security project.
-* [0xdhanesh Blog](https://0xdhanesh.github.io/) - Migrating older research and publishing new technical content.
+
+### Live Projects
+
+* [0xdhanesh Blog](https://0xdhanesh.github.io/) - Security research and technical write-ups.
+* [PTECIAL](https://0xdhanesh.github.io/PTECIAL/) - Interactive web and API penetration-testing checklists.
+* [STRIDE](https://0xdhanesh.github.io/STRIDE/) - Browser-based threat modeling with diagrams, threat rules, and report exports.
 
 ### Issues I’m Contributing To
 

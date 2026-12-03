@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://0xdhanesh.github.io/0xdhanesh/"><img src="./assets/dock-preview.gif" width="710" alt="Six character icons magnify in sequence. Open the interactive dock." /></a>
+  <a href="https://0xdhanesh.github.io/0xdhanesh/"><img src="./assets/dock-preview.gif" width="710" alt="Five project icons magnify in sequence. Open the interactive project dock." /></a>
   <br />
   <a href="https://0xdhanesh.github.io/0xdhanesh/">Open interactive dock</a>
 </p>
@@ -15,34 +15,15 @@ Hey there, welcome! I’m **0xdhanesh**. It’s a pleasure to meet you.
 
 I’m always interested in discussing and collaborating on offensive and defensive security projects. Feel free to reach out using the contact options below.
 
-### Currently Building
-
-* [Igiris](https://github.com/0xdhanesh/Igiris) - An automation-focused offensive security project.
-
 ### Live Projects
 
 * [0xdhanesh Blog](https://0xdhanesh.github.io/) - Security research and technical write-ups.
 * [PTECIAL](https://0xdhanesh.github.io/PTECIAL/) - Interactive web and API penetration-testing checklists.
 * [STRIDE](https://0xdhanesh.github.io/STRIDE/) - Browser-based threat modeling with diagrams, threat rules, and report exports.
 
-### Issues I’m Contributing To
-
-* [Kali ARM](https://gitlab.com/kalilinux/build-scripts/kali-arm/-/work_items/343)
-
 ---
 
-<!-- MIDDLE SECTION: Large Hero/Banner Image -->
 
-### Projects
-- Igiris and Iron
-
-<p align="center">
-  <a href="https://github.com/0xdhanesh/Igiris" title="Igiris - Blood-Red Commander">
-    <img src="./assets/0xdhanesh_featured_projects.png" width="600" alt="Igiris featured project — Shadow Monarch banner" />
-  </a>
-</p>
-
----
 
 <!-- ACHIEVEMENTS SECTION -->
 

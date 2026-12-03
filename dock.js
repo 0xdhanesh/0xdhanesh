@@ -3,8 +3,8 @@ const projects = [
   ["Kaisel", "A Swift toolkit for detecting jailbreaks and checking device integrity on iOS."],
   ["Bellion", "Docker environments for web and mobile security testing, reverse engineering, cryptography, and open-source intelligence."],
   ["Igris", "A local Linux monitor that shows which processes made network connections and what launched them."],
-  ["Kurapika", "An interactive visualizer for exploring Mermaid diagrams."],
-  ["Beru", "C and C++ labs for studying memory safety and practicing reverse engineering."]
+  ["Beru", "C and C++ labs for studying memory safety and practicing reverse engineering."],
+  ["Kurapika", "An interactive visualizer for exploring Mermaid diagrams."]
 ];
 
 const dock = document.querySelector("#dock");
@@ -19,9 +19,12 @@ function select(index) {
   const [name, description] = projects[index];
   const emphasis = document.createElement("em");
   emphasis.textContent = name;
-  document.querySelector("#name").replaceChildren(owner + "/", emphasis);
+  const link = document.querySelector("#project-link");
+  link.href = "https://github.com/" + owner + "/" + name;
+  link.replaceChildren(owner + "/", emphasis);
   const portrait = document.querySelector("#portrait");
   portrait.src = buttons[index].querySelector("img").src;
+  playProjectEffect(name, portrait.src);
   portrait.alt = owner + "/" + name;
   document.querySelector("#description").textContent = description;
   document.querySelector("#number").textContent = String(index + 1).padStart(2, "0");

@@ -1,45 +1,45 @@
-const characters = [
-  ["Violet", "Kaisel", "kaisel.png", "A shadow dragon with obsidian scales and wings lit by violet flame."],
-  ["Shadow", "0xdhanesh", "0xdhanesh-fantasy.png", "An armored commander carrying a greatsword that glows in the dark."],
-  ["Crimson-Eyed", "Bellion", "bellion.png", "Crimson eyes burn beneath the helm of this shadow knight."],
-  ["Crimson", "Igris", "igris.png", "A knight wrapped in dark armor and streaks of crimson."],
-  ["Scarlet", "Kurapika", "kurapika.png", "Kurapika draws a scarlet chain into a sweeping strike."],
-  ["Shadow", "Beru", "beru.png", "Beru, the shadow ant warrior, stands poised with his claws raised."]
+const owner = "0xdhanesh";
+const projects = [
+  ["Kaisel", "A Swift toolkit for detecting jailbreaks and checking device integrity on iOS."],
+  ["Bellion", "Docker environments for web and mobile security testing, reverse engineering, cryptography, and open-source intelligence."],
+  ["Igris", "A local Linux monitor that shows which processes made network connections and what launched them."],
+  ["Kurapika", "An interactive visualizer for exploring Mermaid diagrams."],
+  ["Beru", "C and C++ labs for studying memory safety and practicing reverse engineering."]
 ];
 
 const dock = document.querySelector("#dock");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-const springs = characters.map(() => ({ scale: 1, velocity: 0, target: 1 }));
+const springs = projects.map(() => ({ scale: 1, velocity: 0, target: 1 }));
 let frame = 0;
 let previousTime = 0;
 let touchId = null;
 let hot = -1;
 
 function select(index) {
-  const [first, last, file, description] = characters[index];
+  const [name, description] = projects[index];
   const emphasis = document.createElement("em");
-  emphasis.textContent = last;
-  document.querySelector("#name").replaceChildren(first + " ", emphasis);
+  emphasis.textContent = name;
+  document.querySelector("#name").replaceChildren(owner + "/", emphasis);
   const portrait = document.querySelector("#portrait");
-  portrait.src = "assets/" + file;
-  portrait.alt = first + " " + last;
+  portrait.src = buttons[index].querySelector("img").src;
+  portrait.alt = owner + "/" + name;
   document.querySelector("#description").textContent = description;
   document.querySelector("#number").textContent = String(index + 1).padStart(2, "0");
   buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(index === i)));
 }
 
-const buttons = characters.map(([first, last, file], index) => {
+const buttons = projects.map(([name], index) => {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "item";
-  button.setAttribute("aria-label", first + " " + last);
+  button.setAttribute("aria-label", owner + "/" + name);
   button.setAttribute("aria-pressed", String(index === 0));
   const icon = new Image();
-  icon.src = "assets/" + file;
+  icon.src = "assets/" + name.toLowerCase() + ".png";
   icon.alt = "";
   const tip = document.createElement("span");
   tip.className = "tip";
-  tip.textContent = first + " " + last;
+  tip.textContent = owner + "/" + name;
   tip.setAttribute("aria-hidden", "true");
   button.append(icon, tip);
   button.addEventListener("click", event => {

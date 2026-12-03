@@ -1,0 +1,22 @@
+:root{color-scheme:dark;--accent:#baa3ff;--unit:clamp(33px,8.3vw,70px);--gap:clamp(3px,1vw,13px);font-family:"DM Sans",Arial,sans-serif;color:#f3effa;background:#111017}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 70% 44%,#282136 0%,transparent 48%),#111017}
+header{margin:auto;width:min(92%,1400px);height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff15}
+.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:600;letter-spacing:-.6px}.sigil{font-size:36px;color:var(--accent);line-height:1}.edition,.index,.hint{font:11px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;color:#aaa3b9}
+main{max-width:1250px;margin:auto;min-height:calc(100svh - 84px);display:flex;flex-direction:column;justify-content:center;padding:35px 5% 28px}
+.exhibit{display:grid;grid-template-columns:0.86fr 1.14fr;align-items:center;min-height:clamp(320px,51vh,570px)}
+.caption{position:relative;z-index:1}.index{display:flex;align-items:center;gap:.6em;color:#beb3d1;letter-spacing:.13em}.index span{width:27px;height:1px;background:var(--accent);margin-right:6px}.index b{color:var(--accent)}
+h1{font-family:"DM Sans","Helvetica Neue",Arial,sans-serif;font-size:clamp(60px,7vw,105px);line-height:.99;letter-spacing:-.065em;margin:24px 0}h1 em{display:block;font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--accent);letter-spacing:-.065em}
+#description{max-width:355px;color:#bcb6c8;font-size:clamp(15px,1.2vw,19px);line-height:1.65}
+.stage{position:relative;display:grid;place-items:center;isolation:isolate;height:clamp(315px,51vh,555px);background-image:radial-gradient(#b69ed624 1px,transparent 1px);background-size:18px 18px}
+.orbit{position:absolute;width:min(76%,40vh);aspect-ratio:1;border:1px solid #bba8d528;border-radius:50%;background:radial-gradient(circle,#ab88ff1a,transparent 70%)}
+.orbit:after{content:"";position:absolute;inset:-8%;border:1px dashed #bba8d51a;border-radius:50%}.cross{position:absolute;color:#93849e;font:18px monospace}.a{left:7%;top:12%}.b{right:7%;bottom:12%}
+#portrait{width:94%;height:95%;object-fit:contain;position:absolute;filter:drop-shadow(0 17px 18px #08061088)}
+.controls{align-self:center;text-align:center;margin:clamp(45px,8vh,95px) 0 0}
+#dock{position:relative;display:flex;gap:var(--gap);justify-content:center;align-items:flex-end;width:max-content;margin:auto;padding:12px clamp(12px,2vw,23px) 16px;border:1px solid #e8dcff40;border-radius:25px;background:linear-gradient(150deg,#e3caff23,#a398b611);backdrop-filter:blur(20px);box-shadow:inset 0 1px #ffffff1c,0 15px 32px #0005;touch-action:pan-y}
+.item{position:relative;flex:none;width:var(--unit);height:max(44px,var(--unit));padding:0;background:none;color:inherit;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent;transform:translateX(var(--shift,0px))}
+.item img{width:100%;height:100%;object-fit:contain;pointer-events:none;transform-origin:bottom center;transform:scale(var(--scale,1));filter:drop-shadow(0 3px 2px #0006)}
+.item[aria-pressed=true]:after{content:"";position:absolute;bottom:-9px;left:calc(50% - 2px);width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.tip{position:absolute;bottom:calc(100% + var(--lift,0px) + 9px);left:50%;transform:translateX(-50%);background:#302a39;border:1px solid #ffffff29;color:#f3effa;padding:6px 10px;border-radius:8px;font:12px Arial,sans-serif;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .12s}
+.item.hot{z-index:2}.hot .tip{opacity:1}.item:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}.hint{margin:17px 0 0;font-size:10px}
+@media(max-width:650px){header{height:60px}.brand{font-size:16px}.edition{font-size:9px}main{min-height:calc(100svh - 60px);padding:24px 5%}.exhibit{display:flex;flex-direction:column-reverse}.stage{width:100%;height:clamp(190px,32svh,340px)}.orbit{width:min(58%,27svh)}.caption{text-align:center}.index{justify-content:center}.index span{display:none}h1{font-size:clamp(42px,10vw,64px);margin:12px 0}h1 em{display:inline}#description{margin:10px auto 0;font-size:14px}.controls{margin-top:45px}#dock{border-radius:20px}.item:first-child .tip{left:0;transform:none}.item:last-child .tip{left:auto;right:0;transform:none}}
+@media(prefers-reduced-motion:reduce){.tip{transition:none}}

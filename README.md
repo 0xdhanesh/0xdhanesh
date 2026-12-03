@@ -3,7 +3,11 @@
   <img src="./assets/stats.svg" width="60%" align="middle" alt="Dhanesh Sivasamy — Skills and stats screen" />
 </p>
 
-<br />
+<p align="center">
+  <a href="https://0xdhanesh.github.io/0xdhanesh/"><img src="./assets/dock-preview.gif" width="710" alt="Six character icons magnify in sequence. Open the interactive dock." /></a>
+  <br />
+  <a href="https://0xdhanesh.github.io/0xdhanesh/">Open interactive dock</a>
+</p>
 
 ---
 

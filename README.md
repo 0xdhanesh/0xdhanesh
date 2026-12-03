@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://0xdhanesh.github.io/0xdhanesh/"><img src="./assets/dock-preview.gif" width="710" alt="Five project icons magnify in sequence. Open the interactive project dock." /></a>
+  <a href="https://0xdhanesh.github.io/0xdhanesh/"><img src="./assets/dock-preview-1.gif" width="710" alt="Five project icons magnify in sequence. Open the interactive project dock." /></a>
   <br />
   <a href="https://0xdhanesh.github.io/0xdhanesh/">Open interactive dock</a>
 </p>
